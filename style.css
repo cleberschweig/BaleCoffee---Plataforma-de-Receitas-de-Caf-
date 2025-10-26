@@ -1,0 +1,477 @@
+@import url('https://fonts.googleapis.com/css2?family=Andada+Pro:ital,wght@0,400..840;1,400..840&family=Noticia+Text:ital,wght@0,400;0,700;1,400;1,700&family=Text+Me+One&display=swap');
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #1f1517;
+    color: #ffffff;
+    font-family: Inter, sans-serif;
+    font-weight: 500;
+}
+
+.home-item:hover {
+    color: #aaa;
+    background-color: #2a1d20;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    border-bottom: 2px solid #a45a49;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.2);
+}
+.home-receitas:hover {
+    color: #aaa;
+    background-color: #2a1d20;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    border-bottom: 2px solid #a45a49;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.2);
+}
+
+.home-novidades:hover {
+    color: #aaa;
+    background-color: #2a1d20;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    border-bottom: 2px solid #a45a49;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.2);
+}
+
+.home-melhor-avaliadas:hover {
+    color: #aaa;
+    background-color: #2a1d20;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    border-bottom: 2px solid #a45a49;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.2);
+}
+
+.home-cardapio:hover {
+    color: #aaa;
+    background-color: #2a1d20;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    border-bottom: 2px solid #a45a49;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.2);
+}
+
+.home-bebidas:hover {
+    color: #aaa;
+    background-color: #2a1d20;
+    transform: scale(1.1);
+    transition: all 0.3s ease;
+    border-bottom: 2px solid #a45a49;
+    box-shadow: 0 2px 5px rgb(0, 0, 0, 0.2);
+}
+
+.menu li a {
+    position: relative;
+}
+
+.menu li a [data-tooltip]:hover::after {
+    content: "teste"; /* Pega o texto do data-tooltip */
+    position: absolute;
+    bottom: -30px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #333;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 4px;
+    font-size: 0.8rem;
+    white-space: nowrap;
+}
+
+html {
+    font-family: inter, sans-serif;
+    font-weight: 500;
+}
+
+a {
+    text-decoration: none;
+
+}
+
+
+ul {
+    list-style: none;
+}
+
+nav {
+    position: relative;
+    max-width: 1120px;
+    margin: auto;
+    padding: 1.5rem 2rem 1.5rem;
+    display: flex;
+    flex-direction: column;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: flex-start;
+    gap: 1rem;
+}
+
+@media (min-width: 768px) {
+    nav {
+    flex-direction: row;
+    padding: 1.5rem 10rem;
+            }
+    }
+
+.logo {
+    font-family: "Teko", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+.localizaçao-container {
+    position: absolute;
+    left: 0;
+    top: 0;
+    margin-left: 0%;
+    padding-left: 0%;
+    color: #fff2e7;
+}
+
+.menu {
+    display: flex;
+    flex-direction: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+    color: #fff2e780;
+}
+
+.github {
+    color: #fff2e7;
+    font-weight: 600;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+}
+
+.principal {
+    background: #20171a;
+}
+
+.hero {
+    max-width: 1120px;
+    height: 60vh;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+    gap: 6rem;
+    padding: 0rem 2rem;
+    margin: auto;
+    overflow: clip;
+}
+
+.hero-conteudo {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.destaque {
+    font-family: "Epilogue", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+    text-transform: uppercase;
+}
+
+.marrom {
+    color: #a45a49;
+}
+
+.amarelo {
+    color: #e7a80e;
+}
+
+h1 {
+    font-family: "Montserrat", sans-serif;
+    font-size: 3.5rem;
+    font-weight: 800;
+}
+
+hr {
+    border-color: #a45a49;
+}
+
+.hero-subtitulo {
+    color: #c7bab3;
+    font-family: "Inter", sans-serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.hero-subtitulo-2 {
+     color: #c7bab3;
+     cursor: pointer;
+     text-decoration: underline;
+     font-weight: bold;
+     margin-top: 1rem;
+     display: inline-block;
+}
+.modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.8);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+}
+
+.modal-content {
+    background-color: #2a1d20;
+    padding: 2rem;
+    border-radius: 10px;
+    max-width: 800px;
+    width: 90%;
+    max-height: 80vh;
+    overflow: auto;
+    box-shadow: 0 0 20px rgba(166, 90, 73, 0.4);
+}
+
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.close:hover {
+    color: #fff;
+}
+
+.equipe-titulo {
+    text-align: center;
+    color: #e7a80e;
+    margin-bottom: 2rem;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.funcionarios-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+.funcionario {
+    background: #3a282c;
+    padding: 1.5rem;
+    border-radius: 8px;
+    text-align: center;
+    transition: transform 0.3s ease;
+}
+
+.funcionario:hover {
+    transform: translatey(-5px);
+}
+
+.funcionario-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 1rem;
+    border: 3px solid #a45a49;
+}
+
+.funcionario-nome {
+    color: #fff2e7;
+    font-family: 'Montserrat', sans-serif;
+    margin: 0.5rem 0;
+}
+
+.funcionario-cargo {
+    color: #e7a80e;
+    font-style: italic;
+    margin-bottom: 0.5rem;
+}
+
+.funcionario-desc {
+    color: #c7bab3;
+    font-size: 0.9rem;
+}
+
+
+.hero-imagens-container {
+    max-width: 45%;
+    column-count: 4;
+    column-gap: 1rem;
+    margin: -1rem;
+}
+
+.hero-imagens-container > figure > img {
+    width: 100%;
+    border-radius: 0.5;
+}
+
+.botao-container {
+    width: 100%;
+    max-width: 1120px;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    transform: translate("0, -50%");
+}
+
+button {
+    border: none;
+    padding: 0.6rem; /* Reduzido de 1rem */
+    border-radius: 0.5rem;
+    background: #a45a49;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 50px;  /* Largura fixa */
+    height: 50px; /* Altura fixa */
+
+}
+
+ button img {
+    width: 24px; /* Tamanho reduzido da imagem */
+    height: 24px;
+ }
+
+.receitas {
+    display: flex;
+    flex-direction: column;
+    max-width: 1120px;
+    padding: 3rem 2rem;
+    margin: auto;
+}
+
+.receitas-cabecalho {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.receitas-titulo {
+    font-family: "montserrat", sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #fff2e7;
+}
+
+.receita-subtitulo {
+    color: #c7bab3;
+   font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 400;
+}
+
+.receitas-card-container {
+    padding: 0rem 10 rem;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+}
+
+.receitas-card {
+    background: #241a1c;
+    padding: 2rem;
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    flex-basis: 29rem;
+    margin-top: 2rem;
+}
+
+.receitas-card-cabecalho {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: end;
+}
+
+.receitas-card-cabecalho-detalhes {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+
+}
+
+.receita-titulo  {
+    color:#fff2e7; 
+    font-family: montserrat;
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.receita-avaliacao {
+    color: #c7bab3;
+    font-family: inter;
+    font-size: 1rem;
+    font-weight: 500;
+}
+
+.receita-descricao {
+   color: #c7bab3;
+   font-family: inter;
+   font-size: 1rem;
+   font-weight: 400;
+
+}
+
+
+.receita-descricao-1{
+    color: #c7bab3;
+   font-family: "Inter", sans-serif;
+   font-size: 1rem;
+   font-weight: 400;
+}
+
+.receita-autor {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.receita-autor > img {
+    border-radius: 20rem;
+    width: 1.5rem;
+    height: 1.5rem;
+    object-fit: cover;
+}
+
+footer {
+    padding: 4rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    background: #23181a;
+}
+
+.footer-copy {
+    color: #fff2e7;
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-weight: 500;
+
+}
+
+.footer-autor {
+    color: rgba(255, 242, 231, 0.50);
+    font-family: "Inter", sans-serif;
+    font-size: 1rem;
+    font-style: normal;
+    font-weight: 500;
+}
